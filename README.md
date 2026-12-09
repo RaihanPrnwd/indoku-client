@@ -6,7 +6,7 @@ Paket resmi **Indoku Roleplay** (`139.190.96.82:7777`) untuk **PC (SA-MP 0.3.DL)
 
 | Platform | File | Keterangan |
 |---|---|---|
-| **PC (Full GTA)** | `Indoku-PC-GTA-Full-v1.0.0.7z.001` (+ part berikutnya) | GTA SA lengkap + SA-MP 0.3.DL + CEF + SampVoice + ASI Loader + Plugin `Indoku.asi` v1.0.0 + `Play_Indoku_RP.bat` |
+| **PC (Full GTA)** | `Indoku-PC-GTA-Full-v1.0.0.7z` (803 MB) | GTA SA lengkap + SA-MP 0.3.DL + CEF + SampVoice + ASI Loader + Plugin `Indoku.asi` v1.0.0 + `Play_Indoku_RP.bat` |
 | **PC (Tanpa GTA)** | `Indoku-PC-SAMP-03DL-Pack-v1.0.0.zip` | SA-MP 0.3.DL + CEF + SampVoice + ASI Loader + Plugin `Indoku.asi` v1.0.0 (ekstrak ke GTA SA bersih 1.0 US) |
 | **Mobile (ReSA-MP)** | `Indoku-Mobile-ReSA-v1.0.0.zip` | `IndokuReSA.so` (arm64-v8a) + `Indoku.luac` v1.0.0 |
 | **Mobile (James / AML)** | `Indoku-Mobile-James-v1.0.0.zip` | `libIndoku.so` (armeabi-v7a) + `Indoku.ini` v1.0.0 |
@@ -19,8 +19,8 @@ Paket resmi **Indoku Roleplay** (`139.190.96.82:7777`) untuk **PC (SA-MP 0.3.DL)
 ## Cara Pasang Singkat
 
 ### PC — Full GTA
-1. Download semua file `.7z.001`, `.7z.002`, dst. ke satu folder.
-2. Klik kanan `.7z.001` -> **Extract Here** (7-Zip / WinRAR).
+1. Download `Indoku-PC-GTA-Full-v1.0.0.7z` (803 MB).
+2. Ekstrak menggunakan **7-Zip / WinRAR**.
 3. Jalankan `Play_Indoku_RP.bat`.
 
 ### PC — Tanpa GTA (Sudah Punya GTA SA 1.0 US)
