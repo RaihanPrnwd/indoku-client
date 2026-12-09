@@ -1,36 +1,39 @@
-# Indoku Roleplay — Official Client Packs & Plugin (v1.0.0)
+# Indoku Roleplay — Client Pack & Plugin (v1.0.0)
 
-Paket resmi **Indoku Roleplay** (`139.190.96.82:7777`) untuk **PC (SA-MP 0.3.DL)** dan **Mobile (ReSA-MP & James/AML)**.
+Download di halaman [Releases](https://github.com/RaihanPrnwd/indoku-plugin/releases/latest)
 
-## Download (`Releases -> v1.0.0`)
+## Daftar File Download (`v1.0.0`)
 
 | Platform | File | Keterangan |
 |---|---|---|
-| **PC (Full GTA)** | `Indoku-PC-GTA-Full-v1.0.0.7z` (803 MB) | GTA SA lengkap + SA-MP 0.3.DL + CEF + SampVoice + ASI Loader + Plugin `Indoku.asi` v1.0.0 + `Play_Indoku_RP.bat` |
-| **PC (Tanpa GTA)** | `Indoku-PC-SAMP-03DL-Pack-v1.0.0.zip` | SA-MP 0.3.DL + CEF + SampVoice + ASI Loader + Plugin `Indoku.asi` v1.0.0 (ekstrak ke GTA SA bersih 1.0 US) |
-| **Mobile (ReSA-MP)** | `Indoku-Mobile-ReSA-v1.0.0.zip` | `IndokuReSA.so` (arm64-v8a) + `Indoku.luac` v1.0.0 |
-| **Mobile (James / AML)** | `Indoku-Mobile-James-v1.0.0.zip` | `libIndoku.so` (armeabi-v7a) + `Indoku.ini` v1.0.0 |
+| **PC (GTA Lengkap)** | `Indoku-PC-GTA-Full-v1.0.0.7z` (`803 MB`) | GTA SA lengkap + SA-MP 0.3.DL + CEF + Voice + Plugin Indoku (tinggal ekstrak & main) |
+| **PC (Tanpa GTA)** | `Indoku-PC-SAMP-03DL-Pack-v1.0.0.zip` (`162 MB`) | SA-MP 0.3.DL + CEF + Voice + Plugin Indoku (untuk yang sudah punya GTA SA bersih 1.0 US) |
+| **Mobile (ReSA-MP)** | `Indoku-Mobile-ReSA-v1.0.0.zip` | Plugin Indoku untuk ReSA-MP Android |
+| **Mobile (James / AML)** | `Indoku-Mobile-James-v1.0.0.zip` | Plugin Indoku untuk Client James / AML Android |
 
-## Fitur Utama Plugin Indoku v1.0.0
-- **Sinkronisasi Otomatis Seperti 0.3.DL:** Deteksi otomatis mod kendaraan yang **ditambahkan**, **berubah (cek CRC32 + ukuran)**, maupun **dihapus dari server** (auto-delete cache lama secara aman tanpa menyentuh file 0.3.DL native `0x...`).
-- **Anti-Stutter & Hemat RAM:** Background download prioritas rendah + retry 3x, pacing maksimal 1 build varian per cooldown & 1 rebuild kendaraan per tick, fast-exit O(1) di hook render.
-- **Keamanan:** Verifikasi handshake SHA-256 challenge-response dan pembatasan host resmi Indoku Roleplay.
+---
 
-## Cara Pasang Singkat
+## Cara Pasang
 
-### PC — Full GTA
-1. Download `Indoku-PC-GTA-Full-v1.0.0.7z` (803 MB).
-2. Ekstrak menggunakan **7-Zip / WinRAR**.
-3. Jalankan `Play_Indoku_RP.bat`.
+### 1. PC — GTA Lengkap (`Indoku-PC-GTA-Full-v1.0.0.7z`)
+1. Download `Indoku-PC-GTA-Full-v1.0.0.7z`.
+2. Klik kanan file -> **Extract Here** menggunakan **7-Zip** atau **WinRAR**.
+3. Buka folder hasil ekstrak, lalu klik dua kali **`Play_Indoku_RP.bat`** (atau buka `samp.exe` lalu connect ke `139.190.96.82:7777`).
 
-### PC — Tanpa GTA (Sudah Punya GTA SA 1.0 US)
-1. Ekstrak `Indoku-PC-SAMP-03DL-Pack-v1.0.0.zip` langsung ke folder GTA San Andreas (replace jika diminta).
-2. Jalankan `Play_Indoku_RP.bat` (atau `samp.exe` -> `139.190.96.82:7777`).
+### 2. PC — Tanpa GTA (`Indoku-PC-SAMP-03DL-Pack-v1.0.0.zip`)
+1. Pastikan Anda sudah memiliki folder **GTA San Andreas bersih (1.0 US)**.
+2. Ekstrak seluruh isi `Indoku-PC-SAMP-03DL-Pack-v1.0.0.zip` langsung ke dalam folder GTA San Andreas Anda (pilih **Replace / Timpa** jika diminta).
+3. Jalankan **`Play_Indoku_RP.bat`** atau buka `samp.exe` dan masuk ke `139.190.96.82:7777`.
 
-### Mobile — ReSA-MP
-1. Tutup ReSA-MP, buka `Android/data/com.alyn.resamp/files/mods/AL Loader/` (atau lewat menu Files -> Mod -> AL Loader).
-2. Salin `IndokuReSA.so` ke `lib/` dan `Indoku.luac` ke `scripts/`.
+### 3. Mobile — ReSA-MP (`Indoku-Mobile-ReSA-v1.0.0.zip`)
+1. Tutup game **ReSA-MP** sepenuhnya.
+2. Ekstrak `Indoku-Mobile-ReSA-v1.0.0.zip`.
+3. Buka folder `Android/data/com.alyn.resamp/files/mods/AL Loader/` (bisa lewat tab **Files -> Mod -> AL Loader** di launcher ReSA-MP tanpa root).
+4. Salin **`IndokuReSA.so`** ke folder **`lib/`** dan **`Indoku.luac`** ke folder **`scripts/`** (hapus `Indoku.lua` lama jika ada).
+5. Buka ReSA-MP dan masuk ke server Indoku Roleplay (`139.190.96.82:7777`).
 
-### Mobile — James / AML
-1. Pastikan AndroidModLoader (AML) terpasang.
-2. Salin `libIndoku.so` ke `mods/` dan `Indoku.ini` ke `configs/`.
+### 4. Mobile — James / AML (`Indoku-Mobile-James-v1.0.0.zip`)
+1. Pastikan **AndroidModLoader (AML)** sudah terpasang di client James Anda.
+2. Ekstrak `Indoku-Mobile-James-v1.0.0.zip`.
+3. Salin **`libIndoku.so`** ke folder **`mods/`** dan **`Indoku.ini`** ke folder **`configs/`**.
+4. Jalankan game dan masuk ke server Indoku Roleplay (`139.190.96.82:7777`).
