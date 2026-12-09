@@ -1,47 +1,36 @@
-# Plugin Indoku (ReSA-MP)
+# Indoku Roleplay — Official Client Packs & Plugin (v1.0.0)
 
-Plugin resmi untuk pemain **Indoku Roleplay** khusus **ReSA Multiplayer** (PC & Android).
+Paket resmi **Indoku Roleplay** (`139.190.96.82:7777`) untuk **PC (SA-MP 0.3.DL)** dan **Mobile (ReSA-MP & James/AML)**.
 
-> Pastikan launcher **ReSA-MP** sudah terpasang terlebih dahulu: https://resa-mp.com/download
+## Download (`Releases -> v1.0.0`)
 
----
-
-## Download
-
-Unduh paket sesuai perangkat di halaman **[Releases](https://github.com/RaihanPrnwd/indoku-client/releases/latest)**:
-
-| Platform | Paket | Status |
+| Platform | File | Keterangan |
 |---|---|---|
-| **ReSA-MP PC (Windows x64)** | `Indoku-ReSA-PC-v1.2.0.zip` | Siap dipakai |
-| **ReSA-MP Android (arm64)** | `Indoku-ReSA-Android-v1.2.0.zip` | Siap dipakai (tanpa root) |
-| **ReSA-MP iOS** | — | Terbatas kebijakan code-signing iOS (native library belum bisa di-load tanpa signing Apple) |
+| **PC (Full GTA)** | `Indoku-PC-GTA-Full-v1.0.0.7z.001` (+ part berikutnya) | GTA SA lengkap + SA-MP 0.3.DL + CEF + SampVoice + ASI Loader + Plugin `Indoku.asi` v1.0.0 + `Play_Indoku_RP.bat` |
+| **PC (Tanpa GTA)** | `Indoku-PC-SAMP-03DL-Pack-v1.0.0.zip` | SA-MP 0.3.DL + CEF + SampVoice + ASI Loader + Plugin `Indoku.asi` v1.0.0 (ekstrak ke GTA SA bersih 1.0 US) |
+| **Mobile (ReSA-MP)** | `Indoku-Mobile-ReSA-v1.0.0.zip` | `IndokuReSA.so` (arm64-v8a) + `Indoku.luac` v1.0.0 |
+| **Mobile (James / AML)** | `Indoku-Mobile-James-v1.0.0.zip` | `libIndoku.so` (armeabi-v7a) + `Indoku.ini` v1.0.0 |
 
----
+## Fitur Utama Plugin Indoku v1.0.0
+- **Sinkronisasi Otomatis Seperti 0.3.DL:** Deteksi otomatis mod kendaraan yang **ditambahkan**, **berubah (cek CRC32 + ukuran)**, maupun **dihapus dari server** (auto-delete cache lama secara aman tanpa menyentuh file 0.3.DL native `0x...`).
+- **Anti-Stutter & Hemat RAM:** Background download prioritas rendah + retry 3x, pacing maksimal 1 build varian per cooldown & 1 rebuild kendaraan per tick, fast-exit O(1) di hook render.
+- **Keamanan:** Verifikasi handshake SHA-256 challenge-response dan pembatasan host resmi Indoku Roleplay.
 
-## Fitur v1.2.0
-- **Auto-hapus mod lama:** otomatis membersihkan file cache mod kendaraan yang sudah dihapus/diganti dari server di background thread (aman, tidak menyentuh cache 0.3.DL / `dl_cache`).
-- **Anti-stutter & anti-drop FPS:** pembacaan file asinkron di thread prioritas rendah, build bertahap dengan prioritas kendaraan terdekat, lookup render O(1), dan polling adaptif tanpa spam wakeup.
+## Cara Pasang Singkat
 
----
+### PC — Full GTA
+1. Download semua file `.7z.001`, `.7z.002`, dst. ke satu folder.
+2. Klik kanan `.7z.001` -> **Extract Here** (7-Zip / WinRAR).
+3. Jalankan `Play_Indoku_RP.bat`.
 
-## Cara Pasang
+### PC — Tanpa GTA (Sudah Punya GTA SA 1.0 US)
+1. Ekstrak `Indoku-PC-SAMP-03DL-Pack-v1.0.0.zip` langsung ke folder GTA San Andreas (replace jika diminta).
+2. Jalankan `Play_Indoku_RP.bat` (atau `samp.exe` -> `139.190.96.82:7777`).
 
-### ReSA-MP Android (Tanpa Root)
-1. Tutup game ReSA sepenuhnya.
-2. Buka `Android/data/com.alyn.resamp/files/mods/AL Loader/` (atau lewat menu **Files -> Mod -> AL Loader** di aplikasi ReSA).
-3. Salin:
-   - `IndokuReSA.so` -> ke folder `lib/`
-   - `Indoku.luac` -> ke folder `scripts/`
-   *(Hapus `Indoku.lua` versi lama di `scripts/` jika ada.)*
-4. Jalankan ReSA dan masuk ke server Indoku Roleplay.
+### Mobile — ReSA-MP
+1. Tutup ReSA-MP, buka `Android/data/com.alyn.resamp/files/mods/AL Loader/` (atau lewat menu Files -> Mod -> AL Loader).
+2. Salin `IndokuReSA.so` ke `lib/` dan `Indoku.luac` ke `scripts/`.
 
-### ReSA-MP PC (Windows)
-1. Tutup game ReSA sepenuhnya.
-2. Buka folder `mods/AL Loader/` di direktori GTA San Andreas yang dipakai ReSA.
-3. Salin:
-   - `IndokuReSA.dll` -> ke folder `lib/`
-   - `Indoku.luac` -> ke folder `scripts/`
-   *(Hapus `Indoku.lua` versi lama di `scripts/` jika ada.)*
-4. Jalankan ReSA dan masuk ke server Indoku Roleplay.
-
-> **Tips Anti-Stutter ReSA PC (layar 144Hz):** Di Pengaturan ReSA -> Graphics, matikan **VSync** dan atur **FPS Limit ke 72** (atau 60 untuk layar 60Hz) agar frame pacing stabil tanpa stuttering.
+### Mobile — James / AML
+1. Pastikan AndroidModLoader (AML) terpasang.
+2. Salin `libIndoku.so` ke `mods/` dan `Indoku.ini` ke `configs/`.
